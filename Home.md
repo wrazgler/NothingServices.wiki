@@ -1,5 +1,6 @@
 # [Docker](Docker)
 # [Git](https://github.com/apps/desktop)
+# [.Net](https://dotnet.microsoft.com/en-us/download/dotnet)
 # [Rider](https://www.jetbrains.com/ru-ru/rider/download/#section=mac)
 # [PostgreSQL](PostgreSQL)
 # [SQL](SQL)
