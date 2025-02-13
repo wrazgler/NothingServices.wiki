@@ -94,5 +94,14 @@ services:
 ```
 ## [Востановить базу данных в контейнере Docker](https://www.postgresql.org/docs/current/app-pgrestore.html)
 ```
- docker exec --interactive postgres pg_restore --verbose --clean --create --no-acl --no-owner --host=localhost --username=postgres --dbname=postgres_db < /File/Path/FileName.FileExtension
+docker exec --interactive postgres pg_restore \
+       --verbose \
+       --clean \
+       --create \
+       --no-acl \
+       --no-owner \
+       --host=localhost \
+       --username=postgres \
+       --dbname=postgres_db \
+       < /File/Path/FileName.FileExtension
 ```
