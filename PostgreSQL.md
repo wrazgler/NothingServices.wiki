@@ -20,7 +20,7 @@ psql -d <dbname> -u <username>
 ```shell
 \q
 ```
-## [pg_dump][https://postgrespro.ru/docs/postgresql/9.6/app-pgdump]
+## [pg_dump](https://postgrespro.ru/docs/postgresql/9.6/app-pgdump)
 #### Создать резервную копию базы данных пользовательского формата
 ```shell
 pg_dump \
@@ -35,7 +35,7 @@ pg_dump \
        --verbose \
        --username=postgres
 ```
-## [pg_restore][https://postgrespro.ru/docs/postgresql/9.6/app-pgrestore]
+## [pg_restore](https://postgrespro.ru/docs/postgresql/9.6/app-pgrestore)
 #### Восстановить базу данных из резервной копии
 ```shell
 pg_restore \
