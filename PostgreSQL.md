@@ -40,7 +40,6 @@ pg_dump \
 ```shell
 pg_restore \
        --clean \
-       --create \
        --dbname=postgres_db \
        --host=localhost \
        --no-acl \
