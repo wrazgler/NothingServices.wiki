@@ -31,7 +31,7 @@ pg_dump \
        --host=localhost \
        --format=custom \
        --no-owner \
-       --poer=5432 \
+       --port=5432 \
        --verbose \
        --username=postgres
 ```
